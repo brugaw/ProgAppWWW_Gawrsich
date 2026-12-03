@@ -1,0 +1,8 @@
+cfg.php
+cfg_admimn.php
+
+/vendor/composer/
+/vendor/ezyang/
+/vendor/autoload.php
+
+admin/cache/
