@@ -1,0 +1,10 @@
+cfg.php
+cfg_mail.php
+cfg_auth.php
+admin/cfg_admin.php
+admin/cache/
+
+/vendor/autoload.php
+/vendor/composer/
+/vendor/ezyang/
+/vendor/phpmailer/
